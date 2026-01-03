@@ -1,0 +1,35 @@
+Cucumber Framework : BDD Framework : Behaviour Driven Development
+Test Automation Framework like TESTNG
+
+High Level Concept of Cucumber - Combining with existing TestNG Framework
+
+Part 01 - Basic Cucumber Terminology
+Part 02 - Adding Cucumber in existing framework
+
+
+Part 01 - Basic Cucumber Terminology :
+Gherkin Language : Language to define test cases. or It is a Business Readable, Domain Specific Language that lets you describe software's behaviour.
+
+Important Keyword : Scenario, Feature,Feature File, Scenario Outline, Step Definition.
+
+In Cucumber Test cases are represented as scenarios.
+
+Scenario :
+Given : Preconditions are mentioned in the given keyword.
+when : mentions user actions and for multiple user actions you can add AND keyword
+then : result of the above actions. expected output
+
+Add -> AND : for any multiple precondition or multiple actions and multiple results validation. positive testing
+
+BUT --> Negative outcome
+
+Feature -> Business Requirement
+Feature file -> file ends with .feature extension. acts as a Test Suite which consists of all Scenarios.
+
+Step Definition -> write code for above Given, when , then and AND or But
+Scenario Outline : similar as Scenario but with examples tag so that Scenario will be executed with multiple Test data.
+
+
+
+
+

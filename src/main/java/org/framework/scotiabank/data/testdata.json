@@ -1,0 +1,12 @@
+[
+  {
+    "email": "kishan@gmail.com",
+    "password":"Jinal@123",
+    "prodListToPurchase": ["ZARA COAT 3","IPHONE 13 PRO","ADIDAS ORIGINAL"]
+  },
+  {
+    "email": "jinal1@gmail.com",
+    "password":"Jinal@123",
+    "prodListToPurchase": ["IPHONE 13 PRO"]
+  }
+]
